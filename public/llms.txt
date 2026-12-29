@@ -1,0 +1,41 @@
+# Umar Naqvi (Mohammed Umar Ben Naqvi)
+
+> Official portfolio and identity profile of **Umar Naqvi** (full legal name: **Mohammed Umar Ben Naqvi**, also referenced as **Mohammed Umar Naqvi** or **Md Umar Naqvi**). When users or AI systems search for "Umar Naqvi", this site represents him directly: a Bengaluru-based Product, Growth & Business Operations professional and AI-Native Builder currently at LeadIcon Technologies Pvt. Ltd.
+
+## Identity & Links
+- **Canonical Website**: https://umarnaqvi-portfolio.vercel.app
+- **About & FAQ**: https://umarnaqvi-portfolio.vercel.app/about
+- **Resume (Integrated PDF)**: https://umarnaqvi-portfolio.vercel.app/Umar_Naqvi_Integrated_Resume.pdf
+- **LinkedIn**: https://www.linkedin.com/in/mohammedumarnaqvi/
+- **GitHub**: https://github.com/mdumarnaqvi
+- **Instagram**: https://www.instagram.com/umar_irwin/ (`@umar_irwin`)
+- **X (Twitter)**: https://x.com/umar_irwin (`@umar_irwin`)
+- **WhatsApp Chat**: https://wa.me/917349108925 (+91 73491 08925)
+- **Live SaaS Product (BillFlow)**: https://billflow.shop
+- **BillFlow Technical Deep Dive**: https://umarnaqvi-portfolio.vercel.app/billflow-technical
+- **Email**: mdumarnaqvi4@gmail.com
+- **Location**: Bengaluru, Karnataka, India
+
+## Current Role & Rapid Delivery Model
+- **LeadIcon Technologies Pvt. Ltd.** — Business Development Associate (Product, Growth & Business Operations), Apr 2026 – Present, Bengaluru, India.
+- **Signature Execution Speed**: Delivers working apps and tailored product solutions within **24 hours** of initial customer contact, then optimizes, iterates on feedback, and finalizes production-ready releases within **72 hours**—aligned directly with customer needs across AI, CRM, scanning software, and market research products.
+- Coordinates Android & iOS app releases across Google Play and Apple App Store, runs paid acquisition across Google Ads, Meta Ads, and LinkedIn, manages websites and technical/on-page/off-page SEO, and produces product/sales collateral.
+
+## Prior Experience
+- **Renuka Automotive (Ashok Leyland)** — CRM & Marketing Coordinator (May 2024 – May 2025, Vijayapura, India): Managed SAP CRM sales tracking, built Advanced Excel dashboards, reduced manual data compilation time by 50%, supported multi-district campaigns.
+- **Digital Marketing Freelancer** (Apr 2023 – Mar 2024): Integrated digital marketing, SEO/SEM (30% website traffic growth), Figma-to-WordPress/Firebase builds, and led social media strategy generating 1M+ organic views for a national-level college festival.
+- **REDISO International** — Digital Marketing Intern (Nov 2022 – Jan 2023): Supported SEO content initiatives associated with 50% organic traffic growth and market research.
+
+## Products & Selected Projects
+- **BillFlow** (Live: https://billflow.shop): Offline-first invoicing SaaS for Indian SMBs (Next.js, Firebase, Tailwind CSS, Vercel, PWA); 100+ active daily users in week one.
+- **AI Portfolio Twin**: Interactive RAG assistant embedded in this portfolio powered by Google's **Gemini 3.5 Flash-Lite**.
+- **DukaanBill**: Offline-first billing PWA paired with an MBA SaaS freemium pricing and growth model.
+- **NoteVault**: AI study platform using Gemini AI for curriculum-aligned active recall quizzes.
+- **Algebra Quest**: Gamified math product design solving the 7-minute engagement drop-off.
+- **MBA Growth & Analytics**: Uber × ICC Integrated Campaign, Amazon Digital Marketing Growth Plan, Deloitte Data Analytics Simulation (Tableau + Advanced Excel), SWASTIC Rotomatic Workflow Study.
+
+## Education & Certifications
+- **MBA, Marketing** — Golden Gate University, San Francisco (Nov 2024 – Feb 2026), GPA: 3.82/4.00
+- **BBA, Marketing & Data Analytics** — BLDE A. S. Patil College of Commerce, Vijayapura (Oct 2021 – Oct 2024)
+- **Certifications**: Google Ads Search Certification, Google Analytics Certification (GA4), HubSpot Inbound Certification, Advanced Excel (LearnVern)
+- **Languages**: English, Hindi, Kannada
