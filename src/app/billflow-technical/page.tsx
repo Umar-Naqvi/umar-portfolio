@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { ArrowLeft, CheckCircle2, ExternalLink, Sparkles } from 'lucide-react';
 import { Metadata } from 'next';
 import { AI_MODEL_CONFIG } from '@/lib/data';
+import { SubpageFloatingDock } from '@/components/floating-dock';
 
 const SITE_URL = 'https://umarnaqvi-portfolio.vercel.app';
 
@@ -120,8 +121,8 @@ export default function BillflowTechnicalPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(billflowJsonLd) }}
       />
 
-      <header className="sticky top-0 z-30 bg-[#090b0f]/82 backdrop-blur-xl border-b border-white/[0.08]">
-        <div className="max-w-4xl mx-auto px-5 md:px-8 h-16 flex items-center justify-between">
+      <div className="max-w-4xl mx-auto px-5 md:px-8 pt-10 pb-32 space-y-14">
+        <div className="flex items-center justify-between gap-4">
           <Link
             href="/"
             className="inline-flex items-center gap-2 text-sm text-zinc-300 hover:text-cyan-400 transition-colors"
@@ -133,15 +134,12 @@ export default function BillflowTechnicalPage() {
             href="https://billflow.shop"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs font-semibold bg-cyan-400 text-zinc-950 hover:bg-cyan-300 px-3.5 py-1.5 rounded-lg transition-colors"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold bg-cyan-400 text-zinc-950 hover:bg-cyan-300 px-3.5 py-1.5 rounded-full transition-colors"
           >
             Live Product
             <ExternalLink size={13} />
           </a>
         </div>
-      </header>
-
-      <div className="max-w-4xl mx-auto px-5 md:px-8 py-14 md:py-20 space-y-14">
         <section className="text-left">
           <p className="font-mono text-xs uppercase tracking-[0.16em] text-cyan-400 mb-3">
             Technical &amp; Product Case Study · Built by{' '}
@@ -303,10 +301,10 @@ export default function BillflowTechnicalPage() {
           </ul>
         </section>
 
-        <footer className="pt-8 border-t border-white/[0.08] flex flex-wrap items-center justify-between gap-4 text-xs text-zinc-500">
+        <footer className="pt-8 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs text-zinc-400">
           <span>
             BillFlow Technical Case Study by{' '}
-            <Link href="/about" rel="author" className="text-zinc-300 hover:text-cyan-400 transition-colors">
+            <Link href="/about" rel="author" className="text-zinc-200 hover:text-cyan-400 transition-colors">
               Umar Naqvi
             </Link>
           </span>
@@ -315,6 +313,8 @@ export default function BillflowTechnicalPage() {
           </Link>
         </footer>
       </div>
+
+      <SubpageFloatingDock current="billflow" />
     </main>
   );
 }

@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { Metadata } from 'next';
 import { portfolioData } from '@/lib/data';
+import { SubpageFloatingDock } from '@/components/floating-dock';
 
 const SITE_URL = 'https://umarnaqvi-portfolio.vercel.app';
 
@@ -133,8 +134,8 @@ export default function AboutPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutJsonLd) }}
       />
 
-      <header className="sticky top-0 z-30 bg-[#090b0f]/82 backdrop-blur-xl border-b border-white/[0.08]">
-        <div className="max-w-4xl mx-auto px-5 md:px-8 h-16 flex items-center justify-between">
+      <div className="max-w-4xl mx-auto px-5 md:px-8 pt-10 pb-32 space-y-14">
+        <div className="flex items-center justify-between gap-4">
           <Link
             href="/"
             className="inline-flex items-center gap-2 text-sm text-zinc-300 hover:text-cyan-400 transition-colors"
@@ -145,16 +146,11 @@ export default function AboutPage() {
           <a
             href={portfolioData.profile.resumeUrl}
             download={portfolioData.profile.resumeFileName}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-xs font-medium text-zinc-300 hover:text-white px-3.5 py-1.5 rounded-lg border border-white/10 hover:border-white/20 transition-colors"
+            className="text-xs font-medium text-zinc-200 hover:text-white px-3.5 py-1.5 rounded-full border border-white/10 hover:border-white/25 bg-white/[0.03] transition-colors"
           >
             Download Resume
           </a>
         </div>
-      </header>
-
-      <div className="max-w-4xl mx-auto px-5 md:px-8 py-14 md:py-20 space-y-16">
         {/* Hero */}
         <section>
           <p className="font-mono text-xs uppercase tracking-[0.16em] text-cyan-400 mb-4">
@@ -337,7 +333,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <footer className="pt-8 border-t border-white/[0.08] flex flex-wrap items-center justify-between gap-4 text-xs text-zinc-500">
+        <footer className="pt-8 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs text-zinc-400">
           <span>
             © {new Date().getFullYear()} Umar Naqvi ({portfolioData.profile.name})
           </span>
@@ -346,6 +342,8 @@ export default function AboutPage() {
           </Link>
         </footer>
       </div>
+
+      <SubpageFloatingDock current="about" />
     </main>
   );
 }
