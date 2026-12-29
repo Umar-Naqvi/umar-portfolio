@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     canonical: '/billflow-technical',
   },
   openGraph: {
-    title: 'BillFlow Technical Deep Dive — Built by Umar Naqvi',
+    title: 'BillFlow Technical Deep Dive | Built by Umar Naqvi',
     description:
       'How Umar Naqvi (Mohammed Umar Ben Naqvi) architected and shipped BillFlow from concept to 100+ active daily users in week one.',
     url: `${SITE_URL}/billflow-technical`,
@@ -33,12 +33,12 @@ const challenges = [
     ],
     noteTitle: 'Architecture Trade-off',
     noteBody:
-      'Chose Firestore over traditional SQL for built-in real-time sync, out-of-the-box offline persistence, and simple userId-scoped security rules. Accepted eventual consistency instead of strict ACID guarantees—ideal for SMB invoicing.',
+      'Chose Firestore over traditional SQL for built-in real-time sync, out-of-the-box offline persistence, and simple userId-scoped security rules. Accepted eventual consistency instead of strict ACID guarantees, which is ideal for SMB invoicing.',
   },
   {
     title: 'Challenge 2: Mobile-First UX With Complex Workflows',
     problem:
-      'Invoicing combines customer selection, item search, tax math, and PDF export—yet must feel instant on budget Android phones.',
+      'Invoicing combines customer selection, item search, tax math, and PDF export, yet must feel instant on budget Android phones.',
     solution: [
       'Built a Unified Invoice Hub switching smoothly between All Invoices and By Customer.',
       'Implemented virtualized lists and React Context to keep rendering responsive.',
@@ -59,7 +59,7 @@ const challenges = [
     ],
     noteTitle: 'Why This Mattered',
     noteBody:
-      'Small retailers in India rarely email invoices—they send them on WhatsApp. Designing for actual user behavior drove 100+ active daily users in week one.',
+      'Small retailers in India rarely email invoices; they send them on WhatsApp. Designing for actual user behavior drove 100+ active daily users in week one.',
   },
 ];
 
@@ -71,7 +71,7 @@ export default function BillflowTechnicalPage() {
         '@type': 'TechArticle',
         '@id': `${SITE_URL}/billflow-technical#article`,
         url: `${SITE_URL}/billflow-technical`,
-        headline: 'BillFlow: Technical Deep Dive — Offline-First Invoicing SaaS by Umar Naqvi',
+        headline: 'BillFlow: Technical Deep Dive: Offline-First Invoicing SaaS by Umar Naqvi',
         description:
           'Technical and product breakdown of BillFlow, an offline-first mobile invoicing SaaS architected and shipped in 3 weeks by Umar Naqvi (Mohammed Umar Ben Naqvi).',
         author: { '@id': `${SITE_URL}/#person` },
@@ -155,7 +155,7 @@ export default function BillflowTechnicalPage() {
           <p className="text-base sm:text-lg text-zinc-400 leading-relaxed max-w-2xl mb-6">
             How <strong className="text-zinc-200 font-medium">Umar Naqvi (Mohammed Umar Ben Naqvi)</strong>{' '}
             architected and shipped an offline-first, mobile-native invoicing SaaS for Indian SMBs
-            from concept to live deployment in 3 weeks—reaching 100+ active daily users in week one.
+            from concept to live deployment in 3 weeks, reaching 100+ active daily users in week one.
           </p>
           <a
             href="https://billflow.shop"
@@ -185,7 +185,7 @@ export default function BillflowTechnicalPage() {
                 Market Gap
               </h3>
               <p className="text-sm text-zinc-300 leading-relaxed">
-                Most invoicing apps assumed stable connectivity—a luxury many small shops don’t have
+                Most invoicing apps assumed stable connectivity, a luxury many small shops don’t have
                 during peak billing hours.
               </p>
             </div>
@@ -194,7 +194,7 @@ export default function BillflowTechnicalPage() {
                 Product Insight
               </h3>
               <p className="text-sm text-zinc-300 leading-relaxed">
-                Design for the worst case—zero internet and a budget Android phone—and everything
+                Design for the worst case (zero internet and a budget Android phone) and everything
                 else feels effortless.
               </p>
             </div>

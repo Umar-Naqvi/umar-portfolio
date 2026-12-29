@@ -19,7 +19,7 @@ const SITE_URL = 'https://umarnaqvi-portfolio.vercel.app';
 export const metadata: Metadata = {
   title: 'About Umar Naqvi (Mohammed Umar Ben Naqvi)',
   description:
-    'About Umar Naqvi (Mohammed Umar Ben Naqvi) — Business Development Associate at LeadIcon Technologies (Bengaluru) delivering working apps in 24h and finalized products in 72h, AI-Native Builder, and Golden Gate University MBA.',
+    'About Umar Naqvi (Mohammed Umar Ben Naqvi): Business Development Associate at LeadIcon Technologies (Bengaluru) delivering working apps in 24h and finalized products in 72h, AI-Native Builder, and Golden Gate University MBA.',
   alternates: {
     canonical: '/about',
   },
@@ -36,7 +36,7 @@ const philosophyPoints = [
   {
     icon: <Zap className="text-cyan-400" size={20} />,
     title: 'Working Product in 24 Hours, Finalized in 72',
-    body: 'At LeadIcon Technologies, I translate initial customer contact into a working app or product within 24 hours—then iterate directly with feedback to optimize and finalize within 72 hours. Seeing real software accelerates alignment far faster than static docs.',
+    body: 'At LeadIcon Technologies, I translate initial customer contact into a working app or product within 24 hours, then iterate directly with feedback to optimize and finalize within 72 hours. Seeing real software accelerates alignment far faster than static docs.',
   },
   {
     icon: <Rocket className="text-cyan-400" size={20} />,
@@ -56,7 +56,7 @@ const philosophyPoints = [
   {
     icon: <Target className="text-cyan-400" size={20} />,
     title: 'Constraints Breed Clarity',
-    body: 'Building an offline-first billing app for Indian SMBs and gamifying algebra past a 7-minute engagement drop-off forced sharp scoping—cutting nice-to-haves so the core job-to-be-done shines.',
+    body: 'Building an offline-first billing app for Indian SMBs and gamifying algebra past a 7-minute engagement drop-off forced sharp scoping, cutting nice-to-haves so the core job-to-be-done shines.',
   },
   {
     icon: <Users className="text-cyan-400" size={20} />,
@@ -72,7 +72,7 @@ const faqs = [
   },
   {
     q: 'What does Umar Naqvi do at LeadIcon Technologies?',
-    a: 'At LeadIcon Technologies Pvt. Ltd. (Apr 2026 – Present), Umar Naqvi works across business development, product strategy, technology, and growth for AI, CRM, scanning software, and market research products—providing solutions within 24 hours with working apps and products, then optimizing and finalizing them within 72 hours from initial customer contact.',
+    a: 'At LeadIcon Technologies Pvt. Ltd. (Apr 2026 – Present), Umar Naqvi works across business development, product strategy, technology, and growth for AI, CRM, scanning software, and market research products, providing solutions within 24 hours with working apps and products, then optimizing and finalizing them within 72 hours from initial customer contact.',
   },
   {
     q: 'What products has Umar Naqvi built?',
@@ -169,7 +169,7 @@ export default function AboutPage() {
             based in Bengaluru. I work as a Business Development Associate at{' '}
             <span className="text-zinc-100 font-medium">LeadIcon Technologies Pvt. Ltd.</span>{' '}
             across product strategy, technology, growth marketing, and customer delivery. I don’t
-            write code manually line-by-line—I architect solutions, align stakeholders, and direct
+            write code manually line-by-line; I architect solutions, align stakeholders, and direct
             AI workflows so teams move from idea to working product in hours instead of months.
           </p>
         </section>
@@ -186,7 +186,7 @@ export default function AboutPage() {
             From initial customer contact to finalized product in 72 hours.
           </h2>
           <p className="text-sm sm:text-base text-zinc-400 leading-relaxed mb-8">
-            Solutions span AI, CRM, scanning software, and market research—built directly around
+            Solutions span AI, CRM, scanning software, and market research, built directly around
             what customers and teams need to operate faster.
           </p>
 

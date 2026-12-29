@@ -26,11 +26,11 @@ const SITE_URL = 'https://umarnaqvi-portfolio.vercel.app';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Umar Naqvi (Mohammed Umar Ben Naqvi) — Product, Growth & Business Operations',
+    default: 'Umar Naqvi (Mohammed Umar Ben Naqvi) | Product, Growth & Business Operations',
     template: '%s | Umar Naqvi',
   },
   description:
-    'Official portfolio of Umar Naqvi (Mohammed Umar Ben Naqvi) — Product, Growth & Business Operations professional at LeadIcon Technologies (Bengaluru) and AI-Native Builder. Working apps within 24 hours, finalized products in 72.',
+    'Official portfolio of Umar Naqvi (Mohammed Umar Ben Naqvi), a Product, Growth & Business Operations professional at LeadIcon Technologies (Bengaluru) and AI-Native Builder. Working apps within 24 hours, finalized products in 72.',
   keywords: [
     'Umar Naqvi',
     'Mohammed Umar Ben Naqvi',
@@ -54,9 +54,9 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   openGraph: {
-    title: 'Umar Naqvi (Mohammed Umar Ben Naqvi) — Product, Growth & Business Operations',
+    title: 'Umar Naqvi (Mohammed Umar Ben Naqvi) | Product, Growth & Business Operations',
     description:
-      'Official site of Umar Naqvi (Mohammed Umar Ben Naqvi). Turning customer requirements into working apps in 24 hours—and finalized products in 72 at LeadIcon Technologies, Bengaluru.',
+      'Official site of Umar Naqvi (Mohammed Umar Ben Naqvi). Turning customer requirements into working apps in 24 hours, and finalized products in 72 at LeadIcon Technologies, Bengaluru.',
     url: SITE_URL,
     siteName: 'Umar Naqvi',
     images: [
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
         url: '/logo.png',
         width: 800,
         height: 600,
-        alt: 'Umar Naqvi — Mohammed Umar Ben Naqvi',
+        alt: 'Umar Naqvi (Mohammed Umar Ben Naqvi)',
       },
     ],
     locale: 'en_IN',
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Umar Naqvi (Mohammed Umar Ben Naqvi) — Product, Growth & AI-Native Builder',
+    title: 'Umar Naqvi (Mohammed Umar Ben Naqvi) | Product, Growth & AI-Native Builder',
     description:
       'Official portfolio of Umar Naqvi at LeadIcon Technologies · Working apps in 24h, finalized in 72h.',
     images: ['/logo.png'],
@@ -110,7 +110,7 @@ export default function RootLayout({
         ],
         givenName: 'Mohammed Umar',
         familyName: 'Naqvi',
-        jobTitle: 'Business Development Associate — Product, Growth & Business Operations',
+        jobTitle: 'Business Development Associate - Product, Growth & Business Operations',
         description:
           'Umar Naqvi (Mohammed Umar Ben Naqvi) is a cross-functional Product, Growth & Business Operations professional and AI-Native Builder based in Bengaluru, India. At LeadIcon Technologies Pvt. Ltd., he delivers working apps and products within 24 hours of initial customer contact, then optimizes and finalizes them within 72 hours.',
         url: SITE_URL,
@@ -221,7 +221,7 @@ export default function RootLayout({
         '@type': 'WebSite',
         '@id': `${SITE_URL}/#website`,
         url: SITE_URL,
-        name: 'Umar Naqvi — Mohammed Umar Ben Naqvi Portfolio',
+        name: 'Umar Naqvi (Mohammed Umar Ben Naqvi) Portfolio',
         alternateName: ['Umar Naqvi', 'Umar Naqvi Portfolio'],
         description:
           'Official website and AI-powered portfolio of Umar Naqvi (Mohammed Umar Ben Naqvi).',
@@ -233,7 +233,7 @@ export default function RootLayout({
         '@type': 'ProfilePage',
         '@id': `${SITE_URL}/#profilepage`,
         url: SITE_URL,
-        name: 'Umar Naqvi (Mohammed Umar Ben Naqvi) — Official Portfolio',
+        name: 'Umar Naqvi (Mohammed Umar Ben Naqvi) | Official Portfolio',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         mainEntity: { '@id': `${SITE_URL}/#person` },
         about: { '@id': `${SITE_URL}/#person` },

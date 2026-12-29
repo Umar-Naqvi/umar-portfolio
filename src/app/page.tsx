@@ -1528,7 +1528,7 @@ export default function Home() {
                   </button>
                 </div>
                 <p className="text-[10px] text-center text-zinc-500 mt-2 font-mono">
-                  AI can make mistakes—{' '}
+                  AI can make mistakes.{' '}
                   <a
                     href={portfolioData.profile.contact.socials.whatsapp}
                     target="_blank"

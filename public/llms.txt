@@ -17,14 +17,14 @@
 - **Location**: Bengaluru, Karnataka, India
 
 ## Current Role & Rapid Delivery Model
-- **LeadIcon Technologies Pvt. Ltd.** — Business Development Associate (Product, Growth & Business Operations), Apr 2026 – Present, Bengaluru, India.
-- **Signature Execution Speed**: Delivers working apps and tailored product solutions within **24 hours** of initial customer contact, then optimizes, iterates on feedback, and finalizes production-ready releases within **72 hours**—aligned directly with customer needs across AI, CRM, scanning software, and market research products.
+- **LeadIcon Technologies Pvt. Ltd.** - Business Development Associate (Product, Growth & Business Operations), Apr 2026 – Present, Bengaluru, India.
+- **Signature Execution Speed**: Delivers working apps and tailored product solutions within **24 hours** of initial customer contact, then optimizes, iterates on feedback, and finalizes production-ready releases within **72 hours**, aligned directly with customer needs across AI, CRM, scanning software, and market research products.
 - Coordinates Android & iOS app releases across Google Play and Apple App Store, runs paid acquisition across Google Ads, Meta Ads, and LinkedIn, manages websites and technical/on-page/off-page SEO, and produces product/sales collateral.
 
 ## Prior Experience
-- **Renuka Automotive (Ashok Leyland)** — CRM & Marketing Coordinator (May 2024 – May 2025, Vijayapura, India): Managed SAP CRM sales tracking, built Advanced Excel dashboards, reduced manual data compilation time by 50%, supported multi-district campaigns.
+- **Renuka Automotive (Ashok Leyland)** - CRM & Marketing Coordinator (May 2024 – May 2025, Vijayapura, India): Managed SAP CRM sales tracking, built Advanced Excel dashboards, reduced manual data compilation time by 50%, supported multi-district campaigns.
 - **Digital Marketing Freelancer** (Apr 2023 – Mar 2024): Integrated digital marketing, SEO/SEM (30% website traffic growth), Figma-to-WordPress/Firebase builds, and led social media strategy generating 1M+ organic views for a national-level college festival.
-- **REDISO International** — Digital Marketing Intern (Nov 2022 – Jan 2023): Supported SEO content initiatives associated with 50% organic traffic growth and market research.
+- **REDISO International** - Digital Marketing Intern (Nov 2022 – Jan 2023): Supported SEO content initiatives associated with 50% organic traffic growth and market research.
 
 ## Products & Selected Projects
 - **BillFlow** (Live: https://billflow.shop): Offline-first invoicing SaaS for Indian SMBs (Next.js, Firebase, Tailwind CSS, Vercel, PWA); 100+ active daily users in week one.
@@ -35,7 +35,7 @@
 - **MBA Growth & Analytics**: Uber × ICC Integrated Campaign, Amazon Digital Marketing Growth Plan, Deloitte Data Analytics Simulation (Tableau + Advanced Excel), SWASTIC Rotomatic Workflow Study.
 
 ## Education & Certifications
-- **MBA, Marketing** — Golden Gate University, San Francisco (Nov 2024 – Feb 2026), GPA: 3.82/4.00
-- **BBA, Marketing & Data Analytics** — BLDE A. S. Patil College of Commerce, Vijayapura (Oct 2021 – Oct 2024)
+- **MBA, Marketing**, Golden Gate University, San Francisco (Nov 2024 – Feb 2026), GPA: 3.82/4.00
+- **BBA, Marketing & Data Analytics**, BLDE A. S. Patil College of Commerce, Vijayapura (Oct 2021 – Oct 2024)
 - **Certifications**: Google Ads Search Certification, Google Analytics Certification (GA4), HubSpot Inbound Certification, Advanced Excel (LearnVern)
 - **Languages**: English, Hindi, Kannada

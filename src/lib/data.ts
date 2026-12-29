@@ -40,7 +40,7 @@ export const portfolioData = {
     role: 'Product, Growth & Business Operations',
     secondaryRole: 'AI-Native Builder',
     currentRole: 'Business Development Associate at LeadIcon Technologies Pvt. Ltd.',
-    tagline: 'Turning customer requirements into working apps in 24 hours—and finalized products in 72.',
+    tagline: 'Turning customer requirements into working apps in 24 hours, and finalized products in 72.',
     location: 'Bengaluru, Karnataka, India',
     availability: 'Open to Product, Growth & Business Ops opportunities',
     resumeUrl: '/Umar_Naqvi_Integrated_Resume.pdf',
@@ -63,7 +63,7 @@ export const portfolioData = {
         portfolio: 'https://umarnaqvi-portfolio.vercel.app',
       },
     },
-    bio: 'Cross-functional business and product professional with 3+ years of combined experience across product strategy, growth marketing, business analysis, CRM operations, and AI-accelerated product building. Currently at LeadIcon Technologies in Bengaluru, I bridge business requirements, mobile app releases, and paid acquisition—shipping working apps and products within 24 hours of customer contact, then optimizing and finalizing them within 72 hours.',
+    bio: 'Cross-functional business and product professional with 3+ years of combined experience across product strategy, growth marketing, business analysis, CRM operations, and AI-accelerated product building. Currently at LeadIcon Technologies in Bengaluru, I bridge business requirements, mobile app releases, and paid acquisition, shipping working apps and products within 24 hours of customer contact, then optimizing and finalizing them within 72 hours.',
     aboutPreview:
       'I operate at the intersection of product strategy, growth execution, and AI-native building. Whether gathering requirements for AI and CRM software at LeadIcon, running performance campaigns across Google, Meta, and LinkedIn, or shipping SaaS tools solo with Next.js and Firebase, I focus on turning real customer needs into measurable outcomes fast.\n\nMy operating rhythm: Understand the business bottleneck, deliver a working app or product within 24 hours, and iterate directly with stakeholders to finalize it within 72 hours.',
     philosophy:
@@ -79,7 +79,7 @@ export const portfolioData = {
     eyebrow: 'Rapid Delivery at LeadIcon Technologies',
     headline: 'From initial customer contact to a finalized product in 72 hours.',
     description:
-      'While working for LeadIcon Technologies across AI, CRM, scanning software, and market research products, I translate customer requirements directly into working applications built for what people actually need—moving from discovery to production without traditional bottlenecks.',
+      'While working for LeadIcon Technologies across AI, CRM, scanning software, and market research products, I translate customer requirements directly into working applications built for what people actually need, moving from discovery to production without traditional bottlenecks.',
     stages: [
       {
         window: 'Hour 0',
@@ -119,10 +119,10 @@ export const portfolioData = {
       org: 'LeadIcon Technologies Pvt. Ltd.',
       location: 'Bengaluru, India',
       highlight:
-        'Provided solutions within 24 hours with working apps and products, then optimized and finalized them within 72 hours from initial customer contact—tailored directly to what customers and teams needed.',
+        'Provided solutions within 24 hours with working apps and products, then optimized and finalized them within 72 hours from initial customer contact, tailored directly to what customers and teams needed.',
       bullets: [
         'Work across business development, product strategy, technology, and growth for solutions spanning AI, CRM, scanning software, and market research.',
-        'Gather business requirements, drive feature planning, product analysis, and product-market fit research—translating business needs into actionable product requirements.',
+        'Gather business requirements, drive feature planning, product analysis, and product-market fit research, translating business needs into actionable product requirements.',
         'Deliver working apps and tailored product solutions within 24 hours of initial customer contact, then optimize, iterate on feedback, and finalize within 72 hours.',
         'Coordinate Android and iOS application development, build preparation, release management, and publishing workflows for Google Play and Apple App Store.',
         'Plan and execute customer acquisition campaigns across Google Ads, Meta Ads, and LinkedIn; monitor ad spend, KPIs (CTR, CPC, CVR, ROAS), budgets, and growth opportunities.',
@@ -261,7 +261,7 @@ export const portfolioData = {
       category: 'product',
       year: '2025',
       title: 'BillFlow',
-      heading: 'BillFlow — SaaS Billing Platform',
+      heading: 'BillFlow: SaaS Billing Platform',
       subtitle: 'Mobile-first invoicing for Indian SMBs',
       logoUrl: '/billflow.png',
       logoBg: 'light',
@@ -282,7 +282,7 @@ export const portfolioData = {
       category: 'product',
       year: '2025–2026',
       title: 'AI Portfolio Twin',
-      heading: 'AI Portfolio Twin — RAG Assistant',
+      heading: 'AI Portfolio Twin: RAG Assistant',
       subtitle: 'Conversational interface powered by Gemini 3.5 Flash-Lite',
       logoUrl: '/logo.png',
       logoBg: 'dark',
@@ -305,7 +305,7 @@ export const portfolioData = {
       category: 'product',
       year: '2025',
       title: 'DukaanBill',
-      heading: 'DukaanBill — Offline PWA & SaaS Growth Model',
+      heading: 'DukaanBill: Offline PWA & SaaS Growth Model',
       logoUrl: '/dukaanbill.png',
       logoBg: 'light',
       description:
@@ -346,7 +346,7 @@ export const portfolioData = {
       category: 'product',
       year: '2025',
       title: 'NoteVault',
-      heading: 'NoteVault — AI Study Platform',
+      heading: 'NoteVault: AI Study Platform',
       logoUrl: '/notevault.png',
       logoBg: 'dark',
       description:
@@ -392,7 +392,7 @@ export const portfolioData = {
       category: 'product',
       year: '2025',
       title: 'Algebra Quest',
-      heading: 'Algebra Quest — Gamified Math Learning',
+      heading: 'Algebra Quest: Gamified Math Learning',
       icon: 'Variable',
       logoBg: 'dark',
       description:
@@ -419,7 +419,7 @@ export const portfolioData = {
         },
         architectureChoice: {
           title: 'The Trade-off:',
-          body: 'Prioritized flow state over early vocabulary mastery—engagement first, formal math terms once intuition clicks.',
+          body: 'Prioritized flow state over early vocabulary mastery: engagement first, formal math terms once intuition clicks.',
         },
         whyThisMattered: {
           title: 'Why This Mattered:',
@@ -433,7 +433,7 @@ export const portfolioData = {
       category: 'growth',
       year: '2025–2026',
       title: 'Uber × ICC Campaign',
-      heading: 'Uber × ICC — Integrated Acquisition Campaign',
+      heading: 'Uber × ICC: Integrated Acquisition Campaign',
       icon: 'TrendingUp',
       logoBg: 'dark',
       description:
@@ -470,7 +470,7 @@ export const portfolioData = {
       category: 'growth',
       year: '2025–2026',
       title: 'Amazon Growth Plan',
-      heading: 'Amazon — Digital Marketing Growth Plan',
+      heading: 'Amazon: Digital Marketing Growth Plan',
       icon: 'ShoppingBag',
       logoBg: 'dark',
       description:
@@ -540,7 +540,7 @@ export const portfolioData = {
       category: 'analytics',
       year: '2024',
       title: 'SWASTIC Workflow Study',
-      heading: 'Organizational Workflow Study — SWASTIC Rotomatic',
+      heading: 'Organizational Workflow Study: SWASTIC Rotomatic',
       icon: 'Workflow',
       logoBg: 'dark',
       description:

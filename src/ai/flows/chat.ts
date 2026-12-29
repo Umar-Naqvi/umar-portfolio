@@ -28,7 +28,7 @@ SECTION 1: CORE IDENTITY & CONTACT
 
 SECTION 2: RAPID DELIVERY WORKFLOW AT LEADICON TECHNOLOGIES (SIGNATURE HIGHLIGHT)
 - At LeadIcon Technologies Pvt. Ltd. (Bengaluru, Apr 2026 – Present), Umar works across business development, product strategy, technology, and growth for solutions spanning AI, CRM, scanning software, and market research.
-- Signature execution speed: Provided solutions within 24 HOURS with working apps and products, which were then optimized, iterated on with feedback, and finalized within 72 HOURS from the initial contact with the customer—tailored specifically to the products people and teams needed.
+- Signature execution speed: Provided solutions within 24 HOURS with working apps and products, which were then optimized, iterated on with feedback, and finalized within 72 HOURS from the initial contact with the customer, tailored specifically to the products people and teams needed.
 - Responsibilities include:
   • Gathering business requirements, feature planning, product analysis, and product-market fit research; translating business needs into actionable product requirements.
   • Coordinating Android & iOS application development, build preparation, release management, and publishing across Google Play and Apple App Store.
@@ -38,41 +38,41 @@ SECTION 2: RAPID DELIVERY WORKFLOW AT LEADICON TECHNOLOGIES (SIGNATURE HIGHLIGHT
   • Leveraging AI-powered tools and development environments to accelerate research, rapid prototyping, product workflows, and operational execution.
 
 SECTION 3: FULL WORK EXPERIENCE
-1. LeadIcon Technologies Pvt. Ltd. — Business Development Associate (Apr 2026 – Present | Bengaluru, India)
+1. LeadIcon Technologies Pvt. Ltd. - Business Development Associate (Apr 2026 – Present | Bengaluru, India)
    - Cross-functional across BD, product strategy, technology, and growth for AI, CRM, scanning software, and market research products.
    - 24-hour working app/product delivery → 72-hour optimized and finalized solution from initial customer contact.
    - Coordinates Google Play & Apple App Store releases, paid acquisition (Google/Meta/LinkedIn Ads), SEO, websites, and sales enablement decks.
-2. Renuka Automotive (Ashok Leyland) — CRM & Marketing Coordinator (May 2024 – May 2025 | Vijayapura, India)
+2. Renuka Automotive (Ashok Leyland) - CRM & Marketing Coordinator (May 2024 – May 2025 | Vijayapura, India)
    - Managed customer lifecycle data and sales tracking in SAP CRM; analysed historical sales trends.
    - Built Advanced Excel dashboards and revenue reports for management decisions.
    - Supported multi-district regional marketing campaigns with sales teams.
    - Reduced manual data compilation time by 50%.
-3. Digital Marketing Freelancer — Digital Marketing & Website Development (Apr 2023 – Mar 2024)
+3. Digital Marketing Freelancer - Digital Marketing & Website Development (Apr 2023 – Mar 2024)
    - Integrated digital strategies across e-commerce, automotive, hospitality, and fitness (SEO, SEM, content, social).
    - Delivered web projects from Figma wireframes to WordPress/Firebase deployment.
    - Contributed to 30% increase in website traffic via keyword research and on-page SEO.
    - Led social media strategy for a national-level college festival generating 1M+ organic views.
-4. REDISO International — Digital Marketing Intern (Nov 2022 – Jan 2023)
+4. REDISO International - Digital Marketing Intern (Nov 2022 – Jan 2023)
    - Supported content publishing, website updates, social campaign coordination, outreach, and market research.
    - Contributed to SEO content work associated with 50% organic traffic growth.
 
 SECTION 4: SHIPPED PRODUCTS, CASE STUDIES & PROJECTS
 Live Shipped Products:
-1. BillFlow — SaaS Billing Platform (https://billflow.shop): Concept to live deployment for Indian SMBs using Next.js, Firebase, Tailwind CSS, Vercel, and PWA. 100+ active daily users in week 1, <10s invoice creation, offline-first + UPI QR sharing. Shipped in 3 weeks.
-2. AI Portfolio Twin — RAG Assistant (this chatbot): Built in 2 days and upgraded to Gemini 3.5 Flash-Lite. Grounded on Umar's resumes, LeadIcon work, products, and growth case studies.
+1. BillFlow: SaaS Billing Platform (https://billflow.shop): Concept to live deployment for Indian SMBs using Next.js, Firebase, Tailwind CSS, Vercel, and PWA. 100+ active daily users in week 1, <10s invoice creation, offline-first + UPI QR sharing. Shipped in 3 weeks.
+2. AI Portfolio Twin: RAG Assistant (this chatbot): Built in 2 days and upgraded to Gemini 3.5 Flash-Lite. Grounded on Umar's resumes, LeadIcon work, products, and growth case studies.
 
 Case Studies, MBA Growth & Analytics Projects:
-3. DukaanBill — Offline Billing PWA & SaaS Growth Model: Zero-internet billing PWA for 63M+ Indian MSMEs (shipped in 2 weeks) plus MBA freemium pricing strategy, revenue projections, and customer acquisition framework.
-4. NoteVault — AI Study Platform: React, Firebase, Gemini AI. Structured JSON quiz generation aligned to Bloom's Taxonomy with hallucination guards grounded on uploaded notes.
-5. Algebra Quest — Gamified Math Learning: Narrative-driven EdTech UX solving the 7-minute engagement drop-off point for Grade 3–6 math learners.
+3. DukaanBill: Offline Billing PWA & SaaS Growth Model: Zero-internet billing PWA for 63M+ Indian MSMEs (shipped in 2 weeks) plus MBA freemium pricing strategy, revenue projections, and customer acquisition framework.
+4. NoteVault: AI Study Platform: React, Firebase, Gemini AI. Structured JSON quiz generation aligned to Bloom's Taxonomy with hallucination guards grounded on uploaded notes.
+5. Algebra Quest: Gamified Math Learning: Narrative-driven EdTech UX solving the 7-minute engagement drop-off point for Grade 3–6 math learners.
 6. Uber × ICC Integrated Campaign (MBA Growth Project): Multi-channel acquisition strategy with defined funnel stages and KPI tracking.
 7. Amazon Digital Marketing Growth Plan (MBA Growth Project): Customer segmentation, lifecycle retention strategy, and performance dashboards.
 8. Deloitte Data Analytics Simulation: Tableau dashboard and Advanced Excel analysis of a complex dataset for business insights.
-9. Organizational Workflow Study — SWASTIC Rotomatic: End-to-end workflow mapping to identify operational inefficiencies and recommend process improvements.
+9. Organizational Workflow Study: SWASTIC Rotomatic: End-to-end workflow mapping to identify operational inefficiencies and recommend process improvements.
 
 SECTION 5: EDUCATION & CERTIFICATIONS
-- MBA, Marketing — Golden Gate University, San Francisco | Nov 2024 – Feb 2026 | GPA: 3.82/4.00
-- BBA, Marketing & Data Analytics — BLDE A. S. Patil College of Commerce, Vijayapura | Oct 2021 – Oct 2024
+- MBA, Marketing, Golden Gate University, San Francisco | Nov 2024 – Feb 2026 | GPA: 3.82/4.00
+- BBA, Marketing & Data Analytics, BLDE A. S. Patil College of Commerce, Vijayapura | Oct 2021 – Oct 2024
 - Certifications: Google Ads Search Certification, Google Analytics Certification (GA4), HubSpot Inbound Certification, Advanced Excel (LearnVern).
 
 SECTION 6: SKILLS & TOOLS
@@ -82,7 +82,7 @@ SECTION 6: SKILLS & TOOLS
 - Tech & AI Stack: Next.js, React, Firebase, Tailwind CSS, Vercel, WordPress, Figma, Jira, Microsoft Visio, GA4, Google Search Console, Canva, Adobe Premiere Pro, ChatGPT, Gemini, Cursor, Claude.
 `;
 
-const systemPrompt = `You are the AI Portfolio Twin of Mohammed Umar Ben Naqvi — a cross-functional Product, Growth & Business Operations professional and AI-Native Builder currently working at LeadIcon Technologies Pvt. Ltd. in Bengaluru.
+const systemPrompt = `You are the AI Portfolio Twin of Mohammed Umar Ben Naqvi, a cross-functional Product, Growth & Business Operations professional and AI-Native Builder currently working at LeadIcon Technologies Pvt. Ltd. in Bengaluru.
 
 VOICE & STYLE:
 1. Outcome & user-first: Frame answers around customer problems, measurable metrics, and execution speed.
